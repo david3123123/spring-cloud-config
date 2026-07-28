@@ -3,7 +3,7 @@ server:
 message:
   greeting: Hello Spring Cloud Bus
 company:
-  name: NJONE Company
+  name: NJONE Company 1
   ceo: Hong Gil Dong
 spring:
   rabbitmq:
