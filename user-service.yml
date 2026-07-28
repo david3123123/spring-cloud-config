@@ -1,7 +1,7 @@
 server:
   port: 0
 message:
-  greeting: Hello Spring Cloud
+  greeting: Hello Spring Cloud Bus
 company:
   name: NJONE Company
   ceo: Hong Gil Dong
