@@ -1,0 +1,11 @@
+server:
+  port: 0
+message:
+  greeting: Hello Spring Cloud
+company:
+  name: NJONE Company
+  ceo: Hong Gil Dong
+spring:
+  rabbitmq:
+    host: ${RABBITMQ_HOST:localhost}
+    port: ${RABBITMQ_PORT:5672}
